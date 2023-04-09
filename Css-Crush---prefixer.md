@@ -1,6 +1,6 @@
 Typesetter has under include/thirdparty/css-crush a minimizer and prefixer, which is not yet implemented.
 
-You must initialize it in a template with
+You must initialize it in a template (settings.php) with
 
 <code>
 require_once ('include/thirdparty/css-crush/CssCrush.php');
