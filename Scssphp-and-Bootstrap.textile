@@ -5,4 +5,4 @@ Typesetter uses the inbuilt Scssphp 1.11.0 - compiler for compilation of scss-fi
 
 Therefore it takes much longer, if You compile a bootstrap5-theme (up to 5 seconds).
 
-A workaround i to use a reduced bootstrap.scss like the example_styles.scss.
+A workaround i to use a reduced bootstrap.scss as shown in the example_styles.scss.
