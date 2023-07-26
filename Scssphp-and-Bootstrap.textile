@@ -4,3 +4,5 @@ Typesetter uses the inbuilt Scssphp 1.1.0 - compiler for compilation of scss-fil
 * Bootstrap5.3.min. css is 238 kb 
 
 Therefore it takes much longer, if You compile a bootstrap5-theme (up to 5 seconds).
+
+A workaround i to use a reduced bootstrap.scss like the example_styles.scss.
