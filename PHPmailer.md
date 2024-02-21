@@ -6,7 +6,7 @@ The configuration can be tricky (several fields):
 
 1. The standard after Typesetter-setup is the integrated php-mail (AutomatedSender@yourdomain.com) for which only the email of the administrator is necessary. 
 
-2. Sendmail [https://tecadmin.net/install-sendmail-on-ubuntu/](Sendmail) is very old and no more a standard. You should check if it is installed in Your linux-server.
+2. Sendmail [https://tecadmin.net/install-sendmail-on-ubuntu/](Sendmail) is very old and no more a standard. You should check if it is installed in Your linux-server. (In phpmailer.php line 222 : public $Sendmail = '/usr/sbin/sendmail'; stands the path )
 
 3. Alternatives use the smtp-protocol (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS) :  
 
