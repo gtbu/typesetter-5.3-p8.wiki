@@ -14,7 +14,8 @@ a : Google has smtp.gmail.com" (Port 465 or 587) ---  SSL (Port 465) and TLS and
 
 b : Microsoft : SMTP AUTH client submission endpoint smtp.office365.com ; SMTP port 587 , SMTP encryption STARTTLS (also : smtp-mail.outlook.com )
 
-**BUT there is one new problem** : Many email - providers use now  Oauth or Oauth2 (with second key send by Sms) , and for them a oauth-client is necessary. 
+* Some SMTP servers can forbid connections from "outsiders". Some SMTP servers don't support SSL (or TLS) connections.
+** BUT there is one new problem** : Many email - providers use now  Oauth or Oauth2 (with second key send by Sms) , and for them a oauth-client is necessary. 
 
 Therefore You will have to use a email-provider without this feature, in the most simple case an email account of Your website-provider.
 
