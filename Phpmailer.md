@@ -1,0 +1,11 @@
+* Typesetter 5.2 uses Phpmailer 5.2.7. 
+
+* Typesetter 5.5 p8.3 will have phpmailer 6.9.1 in short :
+
+The configuration can be tricky 
+
+1. The standard after Typesetter-setup is the integrated php-sending (AutomatedSender@localhost) for which only the email of the administrator is necessary. 
+2. Alternatives use the smtp-protocol  :  
+a : Google has smtp.gmail.com" (Port 465 or 587) ---  SSL (Port 465) and TLS and STARTTLS (Port 587)
+b : Microsoft : SMTP port 587 , SMTP encryption STARTTLS
+
