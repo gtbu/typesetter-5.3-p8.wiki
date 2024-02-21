@@ -1,12 +1,17 @@
 * Typesetter 5.2 uses Phpmailer 5.2.7. 
-
 * Typesetter 5.5 p8.3 will have phpmailer 6.9.1 in short :
+
+![SMTP-Contact](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-smtp.jpg)
 
 The configuration can be tricky (several fields): 
 
 1. The standard after Typesetter-setup is the integrated php-mail (AutomatedSender@yourdomain.com) for which only the email of the administrator is necessary. 
 
+***
+
 2. Sendmail [https://tecadmin.net/install-sendmail-on-ubuntu/](Sendmail) is very old and no more a standard. You should check if it is installed in Your linux-server. (In phpmailer.php line 222 : public $Sendmail = '/usr/sbin/sendmail'; stands the standard path; in Emailer.php line 190 : function Sendmail_Path() with the default path '/usr/sbin/sendmail'; ) Many systems install alternatives like ''postfix''.
+
+***
 
 3. Alternatives use the smtp-protocol (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS) :  
 
@@ -20,5 +25,22 @@ b : Microsoft : SMTP AUTH client submission endpoint smtp.office365.com ; SMTP p
 Therefore You will have to use a email-provider without this feature, in the most simple case an email account of Your website-provider.
 
 There is a tool "https://www.heise.de/download/product/smtptool-65510" for problems with individual email-providers.
+
+***
+ In Emailer.php line 32 the code is : case 'smtpauth':
+					$this->SMTPAuth = true;
+					$this->Username = \gp\tool::ConfigValue('smtp_user','');
+					$this->Password = \gp\tool::ConfigValue('smtp_pass','');
+				case 'smtp';
+					$this->IsSMTP();
+In configiuration.php are actual parameters . 
+Line 32 ...... <br />         'mail_method'	=> '', <br />
+                        'sendmail_path'	=> '', <br />
+			'smtp_hosts'	=> '', <br />
+			'smtp_user'	=> '', <br />
+			'smtp_pass'	
+
+
+***
 
 (will be continued with pictures etc.)
