@@ -3,7 +3,7 @@
 
 ![SMTP-Contact](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-smtp.jpg)
 
-The configuration can be tricky (several fields): 
+The configuration has 4 main - parameters and can be tricky (several fields): 
 
 1. The standard after Typesetter-setup is the integrated php-mail (AutomatedSender@yourdomain.com) for which only the email of the administrator is necessary. 
 
@@ -27,13 +27,13 @@ Therefore You will have to use a email-provider without this feature, in the mos
 There is a tool "https://www.heise.de/download/product/smtptool-65510" for problems with individual email-providers.
 
 ***
- In Emailer.php line 32 the code is : case 'smtpauth':
-					$this->SMTPAuth = true;
-					$this->Username = \gp\tool::ConfigValue('smtp_user','');
-					$this->Password = \gp\tool::ConfigValue('smtp_pass','');
-				case 'smtp';
-					$this->IsSMTP();
-In configiuration.php are actual parameters . 
+ In Emailer.php line 32 the code is : case 'smtpauth':<br />
+					$this->SMTPAuth = true;<br />
+					$this->Username = \gp\tool::ConfigValue('smtp_user','');<br />
+					$this->Password = \gp\tool::ConfigValue('smtp_pass','');<br />
+				case 'smtp';<br />
+					$this->IsSMTP();<br />
+In configiuration.php are actual parameters . <br />
 Line 32 ...... <br />         'mail_method'	=> '', <br />
                         'sendmail_path'	=> '', <br />
 			'smtp_hosts'	=> '', <br />
