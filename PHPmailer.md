@@ -9,7 +9,7 @@ The configuration can be tricky (several fields):
 
 a : Google has smtp.gmail.com" (Port 465 or 587) ---  SSL (Port 465) and TLS and STARTTLS (Port 587)
 
-b : Microsoft : SMTP AUTH client submission endpoint smtp.office365.com ; SMTP port 587 , SMTP encryption STARTTLS
+b : Microsoft : SMTP AUTH client submission endpoint smtp.office365.com ; SMTP port 587 , SMTP encryption STARTTLS (also : smtp-mail.outlook.com )
 
 There is a tool "https://www.heise.de/download/product/smtptool-65510" for problems with individual email-providers.
 
