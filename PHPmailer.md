@@ -5,7 +5,10 @@
 The configuration can be tricky (several fields): 
 
 1. The standard after Typesetter-setup is the integrated php-mail (AutomatedSender@yourdomain.com) for which only the email of the administrator is necessary. 
-2. Alternatives use the smtp-protocol (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS) :  
+
+2. Sendmail is very old and no more a standard. You should check if it is installed in Your linux-server.
+
+3. Alternatives use the smtp-protocol (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS) :  
 
 a : Google has smtp.gmail.com" (Port 465 or 587) ---  SSL (Port 465) and TLS and STARTTLS (Port 587)
 
