@@ -2,7 +2,7 @@
 
 * Typesetter 5.5 p8.3 will have phpmailer 6.9.1 in short :
 
-The configuration can be tricky : 
+The configuration can be tricky (several fileds): 
 
 1. The standard after Typesetter-setup is the integrated php-maikl (AutomatedSender@localhost) for which only the email of the administrator is necessary. 
 2. Alternatives use the smtp-protocol  :  
