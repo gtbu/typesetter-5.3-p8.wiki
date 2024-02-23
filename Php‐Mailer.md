@@ -13,6 +13,7 @@ The configuration has 4 main - parameters and can be tricky (several fields):
 
 ***
 ![SMTP-Contact](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-smtp.jpg)
+
 3. Alternatives use the [https://de.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol](SMTP-Protocol) (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS) (**Please do not forget to set the hook into the standard form** ):  
 
 a : Google has smtp.gmail.com" (Port 465 or 587) ---  SSL (Port 465) and TLS and STARTTLS (Port 587)
@@ -20,7 +21,8 @@ a : Google has smtp.gmail.com" (Port 465 or 587) ---  SSL (Port 465) and TLS and
 b : Microsoft : SMTP AUTH client submission endpoint smtp.office365.com ; SMTP port 587 , SMTP encryption STARTTLS (also : smtp-mail.outlook.com )
 
 * Some SMTP servers  forbid connections from "outsiders". Some SMTP servers do not support SSL (or TLS) connections.
-* **BUT there is one new problem** : Many email - providers use now Oauth2 (with second key send by Sms) , and for them a oauth-client is necessary. 
+
+* **BUT there is one new problem** : Many email - providers use now Oauth2 (with second key send by Sms) , and for them a oauth2-client is often necessary(a phpmailer-feature). 
 
 Therefore You will have to use a email-provider without this feature, in the most simple case an email account of Your website-provider.
 
