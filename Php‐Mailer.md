@@ -14,7 +14,7 @@ The configuration has 4 main - parameters and can be tricky (several fields):
 ***
 ![SMTP-Contact](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-smtp.jpg)
 
-3. Alternatives use the [https://de.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol](SMTP-Protocol) (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS) (**Please do not forget to set the hook into the standard form** ):  
+3. Alternatives use the [https://de.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol](SMTP-Protocol) (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS) (**Please do not forget to set the hook into the standard contact-form** ):  
 
 a : Google has smtp.gmail.com" (Port 465 or 587) ---  SSL (Port 465) and TLS and STARTTLS (Port 587)
 
