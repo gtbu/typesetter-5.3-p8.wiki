@@ -2,10 +2,10 @@
 * Typesetter 5.5 p8.3 will have phpmailer 6.9.1 in short :
 ![Standard contact form](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-mail.png)
 
-
 The configuration has 4 main - parameters and can be tricky (several fields): 
 
-1. The standard after Typesetter-setup is the integrated php-mail (AutomatedSender@yourdomain.com) for which only the email of the administrator is necessary. If You use it then You must remove the hook which is active in the above picture : **The hook is necessary if You use smpt, because otherwise tehe automatedsender@mailer.com will be send and the smtp-server rejects the mail. **
+1. The standard after Typesetter-setup is the integrated php-mail (AutomatedSender@yourdomain.com) for which only the email of the administrator is necessary. If You use it, then You must remove the hook which is active in the above picture : 
+**The hook is necessary if You use smpt, because otherwise tehe automatedsender@mailer.com will be send and the smtp-server rejects the mail. **
 
 ***
 
