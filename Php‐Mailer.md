@@ -1,7 +1,7 @@
 * Typesetter 5.2 uses Phpmailer 5.2.7. 
 * Typesetter 5.5 p8.3 will have phpmailer 6.9.1 in short :
+![Standard contact form](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-mail.png)
 
-![SMTP-Contact](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-smtp.jpg)
 
 The configuration has 4 main - parameters and can be tricky (several fields): 
 
@@ -12,7 +12,7 @@ The configuration has 4 main - parameters and can be tricky (several fields):
 2. Sendmail [https://tecadmin.net/install-sendmail-on-ubuntu/](Sendmail) is very old and no more a standard. You should check if it is installed in Your linux-server. (In phpmailer.php line 222 : public $Sendmail = '/usr/sbin/sendmail'; stands the standard path; in Emailer.php line 190 : function Sendmail_Path() with the default path '/usr/sbin/sendmail'; ) Many systems install alternatives like ''postfix''.
 
 ***
-
+![SMTP-Contact](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-smtp.jpg)
 3. Alternatives use the [https://de.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol](SMTP-Protocol) (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS) :  
 
 a : Google has smtp.gmail.com" (Port 465 or 587) ---  SSL (Port 465) and TLS and STARTTLS (Port 587)
