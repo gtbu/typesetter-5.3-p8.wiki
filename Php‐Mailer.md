@@ -32,7 +32,7 @@ b : Microsoft : SMTP AUTH client submission endpoint smtp.office365.com ; SMTP p
 
 * Some SMTP servers  forbid connections from "outsiders". Some SMTP servers do not support SSL (or TLS) connections.
 
-* **BUT there is one new problem** : Many email - providers use now Oauth2 (with second key send by Sms) , and for them a oauth2-client is often necessary(a phpmailer-feature). 
+* **BUT there is one new problem** : Many email - providers use now Oauth2 (with second key send by Sms) , and for them a oauth2-client is often necessary(a phpmailer-feature for which the installation of special apis would be necessary). 
 
 Therefore You will have to use a email-provider without this feature, in the most simple case an email account of Your website-provider.
 
