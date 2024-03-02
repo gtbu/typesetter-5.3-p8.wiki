@@ -16,9 +16,9 @@ The configuration has 4 main - parameters and can be tricky (several fields):
 
 ***
 
-3. Alternatives use the [https://de.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol](SMTP-Protocol) (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS) (**Please do not forget to set the hook into the standard contact-form** ):  
+3. Alternatives use the [https://de.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol](**SMTP-Protocol**) (disadvantage : the mail-password of the provider is stored in Typesetter; advantage : The mail can be send encryted with TLS)  
 
-* For smtp : Please do not forget to set the hook into the standard contact-form: 
+* For smtp and smtp-auth : Please do not forget to set the hook into the standard contact-form: 
 
 The sender is  Your email-address like :  Youruser@eamildomain.com  and beyond Youruser (instead of Automated sender@Yourdomain.com and Automated sender ) - please change it and **save** !
 
