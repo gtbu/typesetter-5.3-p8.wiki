@@ -20,7 +20,7 @@ The configuration has 4 main - parameters and can be tricky (several fields):
 
 * For smtp and smtp-auth : Please do not forget to set the hook into the standard contact-form: 
 
-The sender is now  **Your email-address** like :  Your.user@eamildomain.com  and beyond Your.user (instead of AutomatedSsender@Yourdomain.com and AutomatedSender ) - please change it and **save** !
+The sender is now  **Your email-address** like :  Your.user@emaildomain.com  and beyond Your.user (instead of AutomatedSsender@Yourdomain.com and AutomatedSender ) - please change it and **save** !
 
 In the top - form (advanced) choose smtp and fill in the parameters of Your provider as in the examples.
 
