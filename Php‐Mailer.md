@@ -21,7 +21,7 @@ For php-mail You should remove the hook.
 
 * For smtp and smtp-auth : Please do not forget to set the hook into the standard contact-form: 
 
-The sender is now  **Your email-address** like :  Your.user@emaildomain.com  and beyond Your.user (instead of AutomatedSender@Yourdomain.com and AutomatedSender ) - please change it and **save** !
+The sender is now  **Your email-address** like :  Your.user@emaildomain.com (or as above : peter.smith@mailer.com ) and beyond Your.user (instead of AutomatedSender@Yourdomain.com and AutomatedSender ) - please change it and **save** !
 
 In the top - form (advanced) choose smtp and fill in the parameters of Your provider as in the examples.
 
