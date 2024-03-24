@@ -9,84 +9,72 @@ $date = new DateTimeImmutable('now');
 echo $date->format('%B %d, %Y'); // Outputs "March 24, 2024"
 
 
-$now = new \DateTimeImmutable();
+$now = new \DateTimeImmutable();<br>
 $timestamp = $now->setTimezone(new \DateTimeZone('UTC'));
 
-$day = new \DateTimeImmutable('2024-03-24');
+$day = new \DateTimeImmutable('2024-03-24');<br>
 $day->setTimezone(new \DateTimeZone('UTC'));
 
-$week = ($timestamp->format('z') - $day->format('z')) / 7;
+$week = ($timestamp->format('z') - $day->format('z')) / 7;<br>
 $week = 1 + floor($week);
 
-$week_number = sprintf('% 2u', $week);
+$week_number = sprintf('% 2u', $week);<br>
 
-$day_of_week = $timestamp->format('w');
+$day_of_week = $timestamp->format('w');<br>
 $day_of_week = 1 + $day_of_week;
 
 $day_of_week_number = sprintf('% 2u', $day_of_week);
 
-$time = $timestamp->format('H:i:s');
+$time = $timestamp->format('H:i:s');<br>
 $time_number = sprintf('% 2u', $time);
 
-$date = $timestamp->format('d.m.Y');
+$date = $timestamp->format('d.m.Y');<br>
 $date_number = sprintf('% 2u', $date);
 
-$hour = $timestamp->format('G');
+$hour = $timestamp->format('G');<br>
 $hour_number = sprintf('% 2u', $hour);
 
-$minute = $timestamp->format('g');
+$minute = $timestamp->format('g');<br>
 $minute_number = sprintf('% 2u', $minute);
 
-$day = $timestamp->format('j');
+$day = $timestamp->format('j');<br>
 $day_number = sprintf('% 2u', $day);
 
-$month = $timestamp->format('m');
+$month = $timestamp->format('m');<br>
 $month_number = sprintf('% 2u', $month);
 
-$year = $timestamp->format('Y');
+$year = $timestamp->format('Y');<br>
 $year_number = sprintf('% 2u', $year);
 
 $week_number_of_year = sprintf('% 2u', $timestamp->format('W'));
 
-$day_of_year = $timestamp->format('z') + 1;
+$day_of_year = $timestamp->format('z') + 1;<br>
 $day_of_year_number = sprintf('% 2u', $day_of_year);
 
-$hour_of_day = $timestamp->format('H');
+$hour_of_day = $timestamp->format('H');<br>
 $hour_of_day_number = sprintf('% 2u', $hour_of_day);
 
-$minute_of_hour = $timestamp->format('i');
+$minute_of_hour = $timestamp->format('i');<br>
 $minute_of_hour_number = sprintf('% 2u', $minute_of_hour);
 
-$second = $timestamp->format('s');
+$second = $timestamp->format('s');<br>
 $second_number = sprintf('% 2u', $second);
 
-echo "$week_number_of_year-$week_number-$day_number_of_year\n";
-
-echo "$hour_number:$minute_number:$second_number\n";
-
-echo "Day of week number: $day_of_week_number\n";
-
-echo "Date: $date_number\n";
-
-echo "Hour: $hour_number\n";
-
-echo "Minute: $minute_number\n";
-
-echo "Year: $year_number\n";
-
-echo "Month: $month_number\n";
-
-echo "Week number: $week_number\n";
-
-echo "Day of year: $day_of_year_number\n";
-
-echo "Hour of day: $hour_of_day_number\n";
-
-echo "Minute of hour: $minute_of_hour_number\n";
-
+echo "$week_number_of_year-$week_number-$day_number_of_year\n";<br>
+echo "$hour_number:$minute_number:$second_number\n";<br>
+echo "Day of week number: $day_of_week_number\n";<br>
+echo "Date: $date_number\n";<br>
+echo "Hour: $hour_number\n";<br>
+echo "Minute: $minute_number\n";<br>
+echo "Year: $year_number\n";<br>
+echo "Month: $month_number\n";<br>
+echo "Week number: $week_number\n";<br>
+echo "Day of year: $day_of_year_number\n";<br>
+echo "Hour of day: $hour_of_day_number\n";<br>
+echo "Minute of hour: $minute_of_hour_number\n";<br>
 echo "Second: $second_number\n";
 
-$date = DateTimeImmutable::createFromFormat('j-M-Y', '15-Feb-2009');
+$date = DateTimeImmutable::createFromFormat('j-M-Y', '15-Feb-2009');<br>
 echo $date->format('Y-m-d');
 
 * It is safer to replace sprintf  by snprintf .
