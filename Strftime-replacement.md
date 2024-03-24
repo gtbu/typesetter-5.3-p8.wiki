@@ -76,5 +76,3 @@ echo "Second: $second_number\n";
 
 $date = DateTimeImmutable::createFromFormat('j-M-Y', '15-Feb-2009');<br>
 echo $date->format('Y-m-d');
-
-* It is safer to replace sprintf  by snprintf .
