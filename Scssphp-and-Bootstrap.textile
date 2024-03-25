@@ -1,4 +1,4 @@
-Typesetter uses the inbuilt Scssphp 1.11.0 - compiler for compilation of scss-files and stores the files in the cache-directory.
+Typesetter uses the inbuilt "ScssPhp":https://github.com/scssphp/scssphp 1.11.0 - compiler for compilation of scss-files and stores the files in the cache-directory.
 
 * Bootstrap4.min.css is 141 kb  while
 * Bootstrap5.3.min. css is 238 kb 
