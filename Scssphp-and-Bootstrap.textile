@@ -5,4 +5,4 @@ Typesetter uses the inbuilt "ScssPhp":https://github.com/scssphp/scssphp 1.12.0 
 
 Therefore it takes much longer, if You compile a bootstrap5-theme (up to 5 seconds).
 
-A workaround i to use a reduced bootstrap.scss as shown in the example_styles.scss.
+A workaround is to use a reduced bootstrap.scss as shown in the example_styles.scss.
