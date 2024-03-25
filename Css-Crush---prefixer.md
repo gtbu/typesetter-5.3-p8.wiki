@@ -1,4 +1,4 @@
-Typesetter has under include/thirdparty/css-crush a minimizer and prefixer, which is not yet implemented.
+Typesetter has under include/thirdparty/css-crush a minimizer and prefixer [Csscrush](https://github.com/peteboere/css-crush/tree/master), which is not yet implemented.
 
 You must initialize it in a template (settings.php) with
 
