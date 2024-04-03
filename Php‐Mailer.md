@@ -37,7 +37,7 @@ b : Microsoft : SMTP AUTH client submission endpoint smtp.office365.com ; SMTP p
 
 Therefore You will have to use a email-provider without this feature, in the most simple case an email account of Your website-provider.
 
-There is a tool "https://www.heise.de/download/product/smtptool-65510" for problems with individual email-providers.
+There is a tool "https://www.heise.de/download/product/smtptool-65510" for problems with individual email-providers. So firwalls of providers with shared hostiung may block the coonection to the email-provider.
 
 ***
  In Emailer.php line 32 the code is : case 'smtpauth':<br />
@@ -54,6 +54,7 @@ Line 32 ...... <br />         'mail_method'	=> '', <br />
 			'smtp_pass'	
 
 
+ If You want to see details of the protocol , You can add    $this->SMTPDebug = 2; ( or 3 ) behind line 26 or 27
 ***
 
 (will be continued with pictures etc. for phpmailer 6.91
