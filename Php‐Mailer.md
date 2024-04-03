@@ -48,7 +48,7 @@ In line 32 the code is : case 'smtpauth':<br />
 					$this->Password = \gp\tool::ConfigValue('smtp_pass','');<br />
 				case 'smtp';<br />
 					$this->IsSMTP();<br />
-In configiuration.php are actual parameters . <br />
+In configuration.php are actual parameters . <br />
 Line 32 ...... <br />         'mail_method'	=> '', <br />
                         'sendmail_path'	=> '', <br />
 			'smtp_hosts'	=> '', <br />
