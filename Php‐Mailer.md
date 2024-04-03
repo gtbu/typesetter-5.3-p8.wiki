@@ -41,7 +41,8 @@ There is a tool "https://www.heise.de/download/product/smtptool-65510" for probl
 Some firewalls of shared hostung - providers may block the connection to the email-provider.
 
 ***
- In Emailer.php line 32 the code is : case 'smtpauth':<br />
+### Emailer.php 
+In line 32 the code is : case 'smtpauth':<br />
 					$this->SMTPAuth = true;<br />
 					$this->Username = \gp\tool::ConfigValue('smtp_user','');<br />
 					$this->Password = \gp\tool::ConfigValue('smtp_pass','');<br />
