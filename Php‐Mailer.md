@@ -37,7 +37,8 @@ b : Microsoft : SMTP AUTH client submission endpoint smtp.office365.com ; SMTP p
 
 Therefore You will have to use a email-provider without this feature, in the most simple case an email account of Your website-provider.
 
-There is a tool "https://www.heise.de/download/product/smtptool-65510" for problems with individual email-providers. So firwalls of providers with shared hostiung may block the coonection to the email-provider.
+There is a tool "https://www.heise.de/download/product/smtptool-65510" for problems with individual email-providers. 
+Some firewalls of shared hostung - providers may block the connection to the email-provider.
 
 ***
  In Emailer.php line 32 the code is : case 'smtpauth':<br />
