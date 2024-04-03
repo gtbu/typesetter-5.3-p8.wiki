@@ -59,4 +59,4 @@ Line 32 ...... <br />         'mail_method'	=> '', <br />
  If You want to see details of the protocol , You can add    $this->SMTPDebug = 2; ( or 3 ) behind line 26 or 27
 ***
 
-(will be continued with pictures etc. for phpmailer 6.91
+(will be continued with pictures etc. for phpmailer 6.91 (which is in test with several providers)
