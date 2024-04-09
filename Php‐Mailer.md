@@ -39,6 +39,8 @@ Therefore You will have to use a email-provider without this feature, in the mos
 
 * There is a tool "https://www.heise.de/download/product/smtptool-65510" for problems with individual email-providers. 
 
+* [Webserver Mailcheck](https://de.ssl-tools.net/subjects/3415d573b0183042663d7ae2323e0ff0e7604980) - online
+
 **Some firewalls of shared hosting - providers may block the connection to the external email-provider and allow SMTP first with higher paid accounts.**
 
 ***
