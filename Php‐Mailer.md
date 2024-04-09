@@ -39,7 +39,7 @@ Therefore You will have to use a email-provider without this feature, in the mos
 
 * There is a tool "https://www.heise.de/download/product/smtptool-65510" for problems with individual email-providers. 
 
-**Some firewalls of shared hostung - providers may block the connection to the email-provider allow SMTP first with higher paid accounts.**
+**Some firewalls of shared hosting - providers may block the connection to the external email-provider and allow SMTP first with higher paid accounts.**
 
 ***
 ### Emailer.php 
