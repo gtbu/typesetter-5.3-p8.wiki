@@ -1,0 +1,3 @@
+The [PHP-Dom Wrapper](https://github.com/scotteh/php-dom-wrapper) is a useful tool for templates. It is similar to jquery but at the php-level.
+
+* Please look at the [Documentation](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/include/thirdparty/dom/README.md)
