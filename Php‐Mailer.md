@@ -1,5 +1,5 @@
 * Typesetter 5.2 uses Phpmailer 5.2.7. 
-* Typesetter 5.5 p8.3 hase now phpmailer 6.9.1 :
+* Typesetter 5.5 p8.3 has now phpmailer 6.9.1 :
 
 The configuration has 4 main - parameters and can be tricky (several fields): 
 
