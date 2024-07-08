@@ -29,8 +29,11 @@ Example: `gpOutput::GetPoweredByLink(true);`
 
 
 ### GetGadget() ###
-Outputs a [Gadget](https://github.com/Typesetter/Typesetter/wiki/Content-Elements-%E2%80%93-Gadgets).  
-Example: `gpOutput::GetGadget('Search');`
+Outputs a Gadget. Built-in Gadgets are Contact, Search, Admin Link and Login Link
+
+(  gpOutput::GetGadget(the_gadget_id)  )
+ 
+Example: `gpOutput::GetGadget('Search');
 
 
 ### Get() ###
