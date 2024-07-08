@@ -1,6 +1,4 @@
-# Output functions #
-
-Usually called from template.php
+* Output functions - usually called from template.php
 
 ### GetHead() ###
 Outputs CMS generated content for the page's &lt;head&gt; section, such as &lt;meta&gt; and &lt;link&gt; elements.
