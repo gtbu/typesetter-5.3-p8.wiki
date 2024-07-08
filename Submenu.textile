@@ -1,4 +1,4 @@
-The Typesetter menu is detailled in [Version-5.2-Wiki](https://github.com/gtbu/Typesetter5.2/wiki/Menu-options).
+The Typesetter menu is detailled in "Version5.2-Wiki":https://github.com/gtbu/Typesetter5.2/wiki/Menu-options
 
 Some users may want to use submenus in a sidebar. In menu.php 150 stands
 
