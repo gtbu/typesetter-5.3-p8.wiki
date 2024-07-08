@@ -28,4 +28,6 @@ GetSubMenu('arg', false, 1); // $search_level will be 1
 GetSubMenu('arg', false, 2); // $search_level will be 2
 GetSubMenu('arg'); // $search_level will be 0 (default value)
 
+*** < ? php GetSubMenu() > can be used with (,,1...3).
+
 Also : <?php gpOutput::Get('BottomSubMenu');  ?>	
