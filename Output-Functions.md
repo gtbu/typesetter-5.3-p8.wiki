@@ -42,7 +42,7 @@ A common, multi-purpose output function
 Example: `gpOutput::Get();`  
 This will output an 'empty' area. Use Layout Editor to insert arbitrary areas such as Extra Content, Menus or Gadgets here.
 
-#### Menus ####
+### Menus ###
 
 Example: `gpOutput::Get('Menu');`  
 Outputs the main menu but only its 1st level.
@@ -77,7 +77,7 @@ Description pending.
 Example: `gpOutput::Get('CustomMenu', 1, 4, 1, 1, 'm1');`  
 Description pending.
 
-#### Extra Content ####
+### Extra Content ###
 Example: `gpOutput::Get('Extra', 'Side_Menu');`  
 Outputs the 'Side Menu' extra content.
 
