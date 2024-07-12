@@ -15,9 +15,9 @@ public function GetSubMenu($arg='',$info=false,$search_level=0){
 Therefore a more flexible function
 public function GetSubMenu($arg='', $info=false, $search_level=0){
     global $page;
+    $mlevel = $search_level;
     $this->curr_menu = $arg;
     $source_menu_array = $this->GetMenuArray($arg);
-    $mlevel = $search_level;
     $search_level = $mlevel;
     $reset_level = 0;
     if( !empty($search_level) ){
