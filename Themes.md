@@ -1,0 +1,11 @@
+Most of the inbuilt themes are based on Bootstrap.
+
+1. The inbuilt Less-Compiler can handle Bootstrap 3
+
+2. The inbuilt Scssphp-Compiler can handle Bootstrap 3 to 5.3 : 
+
+** Bootstrap 4 - Theme : This theme can be adjusted directly in the site : Right top corner "Layout-Editor".
+
+** Bootstrap 5.3 multi : This theme has a multi-dropdown and an offcanvas - sidebar . It is an example of use of the ScssPHP compiler with Bootstrap 5.3 
+
+(In some cases in [Line 137](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/themes/Bootstrap5.3_mult/template.php#L137) the string position-absolute should be replaced with position-relative, if the footer hangs in the middle of the side)
