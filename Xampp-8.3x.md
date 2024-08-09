@@ -7,7 +7,7 @@ which you can unpack (7-zip) for installation like e:\xampp83\
 
 * Then unzip the ...8.3.zip  into the php directory (overwrite) and also into the \php\windowsXamppPhp - directory (overwrite).
 
-* Then start setup_xampp.bat 
+* Then start setup_xampp.bat and then xampp-control and start Apache
 
 * after it go to http://localhost/dashboard/phpinfo.php 
 
