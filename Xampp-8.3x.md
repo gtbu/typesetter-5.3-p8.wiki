@@ -11,4 +11,4 @@ which you can unpack (7-zip) for installation like e:\xampp83\
 
 * after it go to http://localhost/dashboard/phpinfo.php 
 
-(of course : in the php.ini : activate intl and zip-extensions )
+(not to forget : in the php.ini : activate intl and zip-extensions )
