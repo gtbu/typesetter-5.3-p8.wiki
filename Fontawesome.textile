@@ -14,7 +14,9 @@ There is a FA 5.13 plugin, whose installation embeds Fontawesome 5.13 permanent.
 
 2. “X” is Twitter's rebranded identity, envisioned by Elon Musk, who acquired Twitter in 2022 .
 
-[The fa-x-twitter Icon is from FontAwesome Version 6.4.2 available](https://github.com/FortAwesome/Font-Awesome/issues/20222) ::: class="fa fa-x-twitter"
+[The fa-x-twitter Icon is from FontAwesome Version 6.4.2 available](https://github.com/FortAwesome/Font-Awesome/issues/20222) :::
+
+* https://fontawesome.com/icons/x-twitter?f=brands&s=solid  --->  class="fa-brands fa-x-twitter"
 
 3. In the 3 functions.php of the subthemes of the bootstrap4 - theme stands : 20  common::LoadComponents('bootstrap4-js,fontawesome');
 which has to be replaced by common::LoadComponents('bootstrap4-js,fontawesome6');
