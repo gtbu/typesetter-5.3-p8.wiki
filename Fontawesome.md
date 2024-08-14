@@ -17,6 +17,6 @@ There is a FA 5.13 plugin, whose installation embeds Fontawesome 5.13 permanent.
 [The fa-x-twitter Icon is from FontAwesome Version 6.4.2 available](https://github.com/FortAwesome/Font-Awesome/issues/20222)(https://github.com/FortAwesome/Font-Awesome/issues/20222). ::: class="fa fa-x-twitter"
 
 3. In the 3 functions.php of the subthemes of the bootstrap4 - theme stands : 20  common::LoadComponents('bootstrap4-js,fontawesome');
-which has to be replaced by common::LoadComponents('bootstrap4-js,fontawesome6');
+which has to be replaced by common::LoadComponents('bootstrap4-js,fontawesome**6**');
 
-P.S. You should have the newest combine.php and the updated thirdparty/fontawesome directory !
+**P.S.** You should have the newest combine.php and the updated thirdparty/fontawesome directory !
