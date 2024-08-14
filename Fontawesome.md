@@ -19,3 +19,5 @@ There is a FA 5.13 plugin, whose installation embeds Fontawesome 5.13 permanent.
 
 3. In the 3 functions.php of the subthemes of the bootstrap4 - theme stands : 20  common::LoadComponents('bootstrap4-js,fontawesome');
 which has to be replaced by common::LoadComponents('bootstrap4-js,fontawesome6');
+
+P.S. You should have the newest combine.php and the updated thirdparty/fontawesome directory !
