@@ -4,7 +4,8 @@ There is a FA 5.13 plugin, whose installation embeds Fontawesome 5.13 permanent.
 
 1. The Bootstrap4-theme has in its heading 5 icons with the code :
 <code>
-< div class="GPAREA filetype-text"><a title="Twitter" class="fa fa-twitter" target="blank" href="https://twitter.com">‌</a>
+< div class="GPAREA filetype-text">
+                < a title="Twitter" class="fa fa-twitter" target="blank" href="https://twitter.com">‌</a>
 		< a title="facebook" class="fa fa-facebook" target="blank" href="https://www.facebook.com">‌</a>
 		< a title="Instagram" class="fa fa-instagram" target="blank" href="https://www.instagram.com">‌</a>
 		< a title="LinkedIn" class="fa fa-linkedin-square" target="blank" href="https://www.linkedin.com">‌</a>
