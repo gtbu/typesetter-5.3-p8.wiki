@@ -11,7 +11,7 @@ There is a FA 5.13 plugin, whose installation embeds Fontawesome 5.13 permanent.
   < a title="YouTube" class="fa fa-youtube" target="blank" href="https://www.youtube.com">‌</a>   // fa-brands fa-youtube
   < a title="Skype" class="fa fa-skype" target="blank" href="https://www.skype.com">‌</a>   // fa-brands fa-skype
 
-(also : fa-solid fa-triangle-exclamation // fa-solid fa-check  // fa-solid fa-envelope  //  fa-solid fa-phone  )
+(Fa 6.6 also : fa-solid fa-triangle-exclamation // fa-solid fa-check  // fa-solid fa-envelope  //  fa-solid fa-phone  )
 
 2. “X” is Twitter's rebranded identity, envisioned by Elon Musk, who acquired Twitter in 2022 .
 
