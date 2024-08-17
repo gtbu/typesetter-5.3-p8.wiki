@@ -1,4 +1,4 @@
-Typesetter uses Fontawesome 4.7 , which is a bit old but in most cases sufficient.
+Typesetter uses Fontawesome 4.7 , which is a bit old but in most cases sufficient (31KB against 95KB).
 
 There is a FA 5.13 plugin, whose installation embeds Fontawesome 5.13 permanent.
 
