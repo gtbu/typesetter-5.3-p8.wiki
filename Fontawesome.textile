@@ -24,4 +24,4 @@ There is a FA 5.13 plugin, whose installation embeds Fontawesome 5.13 permanent.
 **P.S. You should have the newest include/tool/Output/combine.php** and the updated thirdparty/fontawesome and thirdparty/js directories !
 
 * An alternative is a bootstrap-icon : https://icons.getbootstrap.com/icons/twitter-x/    --- or also very simple a white X
-< i class="fa fa-times" style="color: white;"></i> 
+< i class="fa fa-times" style="color: white; font-size:18px;"></i> 
