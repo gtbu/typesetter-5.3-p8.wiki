@@ -1,6 +1,6 @@
 Typesetter uses google recaptcha v2 .
 
-If You want to implement the new "recaptcha v3":https://developers.google.com/recaptcha/docs/v3 then You can add the html-code of the following examples with "ckeditor -> souce-code" into the contact-page and the necessary php-code into the settings.php, which You will find parallel to the template.php of the selected theme. 
+If You want to implement the new "recaptcha v3":https://developers.google.com/recaptcha/docs/v3 then You can add the html-code of the following examples with "ckeditor -> souce-code" into the contact-page and the necessary php-code into the settings.php (also links to javascript-files) , which You will find parallel to the template.php of the selected theme. 
 
 * "dev.to - recaptcha 3":https://dev.to/thedevdrawer/implementing-recaptcha-v3-1mm6
 
