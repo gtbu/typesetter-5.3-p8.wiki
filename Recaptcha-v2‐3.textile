@@ -9,3 +9,5 @@ For implementation of the new "recaptcha v3":https://developers.google.com/recap
 * "Stackoverflow : recaptcha 3 - example":https://stackoverflow.com/questions/51507695/google-recaptcha-v3-example-demo
 
 ** For simple security is a spam-plugin with numbers under "available plugins".
+
+However, there is one type of spam that cannot be controlled, namely the entry of form data via East Asian or Russian hotlines!
