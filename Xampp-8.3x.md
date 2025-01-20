@@ -1,4 +1,4 @@
-**Those users who wait for Xampp 8.3 and php 8.4 **
+** For those users who wait for Xampp with php8.3 and php 8.4 **
 
 * At https://windows.php.net/download/  is the VS16 x64 Thread Safe - 8.3 -  zip.
 
