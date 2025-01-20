@@ -14,3 +14,6 @@ which you can unpack (7-zip) for installation like e:\xampp83\
 (not to forget : in the php.ini : **activate** intl and zip-extensions )
 
 P.S.: Evtl. problems with php_curl.dll come from the old libssh2.dll in /apache/bin which needs exchange with the new one from /php/ext  
+
+
+A better alternative is https://www.wampserver.com/en/download-wampserver-64bits/ Wamp Server 3.3.7
