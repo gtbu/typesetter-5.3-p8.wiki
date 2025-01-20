@@ -12,3 +12,5 @@ which you can unpack (7-zip) for installation like e:\xampp83\
 * after it go to http://localhost/dashboard/phpinfo.php 
 
 (not to forget : in the php.ini : activate intl and zip-extensions )
+
+P.S.: Evtl. problems with php_curl.dll come from the old libssh2.dll in /apache/bin which needs exchange with the new one from /php/ext  
