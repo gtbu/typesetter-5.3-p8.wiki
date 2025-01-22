@@ -1,0 +1,21 @@
+** The development of Xampp 8.2 has stopped **
+
+* **PHP** : At https://windows.php.net/download/ is for Php 8.3 : VS16 x64 **Thread Safe** - 8.3 -  zip.
+
+* At https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/ is the old [Xampp 8.2.12 portable](xampp-portable-windows-x64-8.2.12-0-VS16.zip)
+which you can unpack (7-zip) for installation in a directory like e:\xampp83\ and start the setup_xampp.bat.
+
+* For 8.3 You can unzip the thread safe ...8.3.zip  into the Xampp - php directory (overwrite) and also into the \php\windowsXamppPhp - directory (overwrite).  Then start setup_xampp.bat and then xampp-control and start Apache
+
+* After it go to http://localhost/dashboard/phpinfo.php ans look at the php-version. 
+
+For php 8.4 also patches of the Apache-files are necessary like replacement old libssh2.dll and more. 
+
+***
+
+*** **Alternatives** are 
+* Xampp Lite** https://sourceforge.net/projects/xampplite/files/8.4/8.4.1/x64/php-man-de/ (portable) 
+* https://www.wampserver.com/en/download-wampserver-64bits/ Wamp Server 3.3.7 (filehorse) 
+
+**do not to forget** : In the php.ini **activate** intl and zip-extensions -- in lines 947 and 975 of php.ini (remove the ;)
+***
