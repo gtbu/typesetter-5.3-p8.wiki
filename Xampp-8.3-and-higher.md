@@ -14,7 +14,8 @@ For php 8.4 also patches of the Apache-files are necessary like replacement old 
 ***
 
 *** **Alternatives** are 
-* Xampp Lite** https://sourceforge.net/projects/xampplite/files/8.4/8.4.1/x64/php-man-de/ (portable) 
+* Xampp Lite 8.3 ** https://sourceforge.net/projects/xampplite/files/8.3/8.3.14/x64/  (portable) 
+* Xampp Lite 8.4 ** https://sourceforge.net/projects/xampplite/files/8.4/8.4.1/x64/php-man-de/ (portable) 
 * https://www.wampserver.com/en/download-wampserver-64bits/ Wamp Server 3.3.7 (filehorse) 
 
 ** Please do not to forget** : In the php.ini **activate** gd, intl and zip-extensions -- in lines 944, 947 and 975 of php.ini (remove the ;)
