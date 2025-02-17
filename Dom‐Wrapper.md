@@ -5,3 +5,27 @@ The [PHP-Dom Wrapper](https://github.com/scotteh/php-dom-wrapper) is a useful to
 * Please look at the [Documentation](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/include/thirdparty/dom/README.md)
 
 * About [PHP - Document Object Model](https://www.php.net/manual/de/book.dom.php) (manual)
+
+
+A basic autoloader  is 👍 
+<pre>
+
+spl_autoload_register(function ($class) {
+    $prefix = 'Scotteh\\DOMWrapper\\';
+    $base_dir = __DIR__ . '/path/to/domwrapper/src/';
+
+    $len = strlen($prefix);
+    if (strncmp($prefix, $class, $len) !== 0) {
+        return; // class does not use the prefix
+    }
+
+    $relative_class = substr($class, $len);
+
+    $file = $base_dir . str_replace('\\', '/', $relative_class) . '.php';
+
+    if (file_exists($file)) {
+        require $file;
+    }
+});
+
+</pre>
