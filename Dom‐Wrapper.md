@@ -27,5 +27,5 @@ spl_autoload_register(function ($class) {
         require $file;
     }
 });
-
+ and : require_once __DIR__ . '/vendor/scotteh/php-dom-wrapper/autoloader.php';
 </pre>
