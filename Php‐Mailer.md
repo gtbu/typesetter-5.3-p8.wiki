@@ -3,9 +3,9 @@
 
 The configuration has 4 main - parameters and can be tricky (several fields): 
 
-![SMTP-Contact](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-smtp.jpg)
+![SMTP-Contact](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Addons/contact-smtp.jpg)
 
-![Standard contact form](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/contact-mail.png)
+![Standard contact form](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Addons/contact-mail.png)
 
 1. The standard after Typesetter-setup is the integrated php-mail (AutomatedSender@yourdomain.com) for which only the email of the administrator is necessary. If You use it, then You must **remove the hook** which is active in the above picture : 
 **The hook is necessary if You use SMTP, because otherwise the AutomatedSender@mailer.com will be send and the smtp-server rejects the mail. **
