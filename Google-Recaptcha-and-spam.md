@@ -10,7 +10,7 @@ For implementation of the new ["recaptcha v3"](https://developers.google.com/rec
 
 * "Stackoverflow : [recaptcha 3 - example](https://stackoverflow.com/questions/51507695/google-recaptcha-v3-example-demo)
 
-** Another possibility for V3 is [this recaptcha v3](https://github.com/gtbu/Contact-Form-PHP-25) - code
+** Another possibility for V3 is [this recaptcha v3](https://github.com/gtbu/Contact-Form-PHP-25) - code. You can for example add the Ajax-js to the settings.php and import the ajax-php into the template.php
 
 *** For simple security is a spam-plugin with numbers in the CMS under "available plugins".
 
