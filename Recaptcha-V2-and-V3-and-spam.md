@@ -1,4 +1,4 @@
-Typesetter still uses the newest Google recaptcha v2 and not yet v3. You have to paste the 2 encrypted numers of Google domain registration in to the bottom mail fields.
+Typesetter still uses the newest Google recaptcha v2 and not yet v3. You have to paste the 2 encrypted numbers of Google domain registration in to the bottom mail fields.
 
 * You can get the [both numbers at Google](https://www.google.com/recaptcha/admin/create) or reCAPTCHA keys [for websites multilang)](https://cloud.google.com/recaptcha/docs/create-key-website)
 
