@@ -4,7 +4,7 @@ Most of the inbuilt themes are based on Bootstrap.
 
 2. The inbuilt Scssphp-Compiler can handle Bootstrap 3 to 5.3 : 
 
-** Bootstrap 4 - Theme : This theme can be adjusted directly in the site : Right top corner "Layout-Editor".
+** Bootstrap 4 - Theme : This theme can be adjusted directly in the site : Right top corner "Layout-Editor" (colors - small mode etc.)
 
 ** Bootstrap 5.3 multi : This theme has a multi-dropdown and an offcanvas - sidebar . It is an example of use of the ScssPHP compiler with Bootstrap 5.3 
 
