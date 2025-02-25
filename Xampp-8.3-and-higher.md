@@ -20,4 +20,4 @@ For php 8.4 also patches of the Apache-files are necessary like replacement old 
 
 ** **Please do not to forget** ** : In the php.ini **activate** gd, intl and zip-extensions -- in lines 944, 947 and 975 of php.ini (remove the ;)
 
-[php-ini](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/xampp-ini.jpg)
+![php-ini](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/xampp-ini.jpg)
