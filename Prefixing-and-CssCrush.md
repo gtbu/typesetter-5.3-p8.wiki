@@ -21,4 +21,74 @@ echo csscrush_tag($file1);
 
 </code>
 
+***
+<pre>
+Examples :
+    // --- Example 1: Default Behavior (Minified) ---
+    // You don't *need* to pass options if you want the defaults,
+    // but being explicit can be clearer.
+    echo "<!-- Default CSS (Minified) -->\n";
+    $options_default = ['minify' => true]; // Explicitly setting the default
+    echo csscrush_tag($inputFile, $options_default);
+    echo "\n\n";
+
+
+    // --- Example 2: Without Minification ---
+    echo "<!-- CSS Without Minification -->\n";
+    $options_no_minify = ['minify' => false];
+    echo csscrush_tag($inputFile, $options_no_minify);
+    echo "\n\n";
+
+
+    // --- Example 3: Without Minification, adding HTML attributes ---
+    echo "<!-- CSS Without Minification, with ID -->\n";
+    $options_no_minify = ['minify' => false];
+    $tag_attributes = ['id' => 'main-styles', 'media' => 'screen'];
+    echo csscrush_tag($inputFile, $options_no_minify, $tag_attributes);
+    echo "\n\n";
+
+
+    // --- Example 4: Using csscrush_file to get only the URL ---
+    echo "<!-- Manually created link tag (No Minification) -->\n";
+    $options_no_minify = ['minify' => false];
+    $processed_css_url = csscrush_file($inputFile, $options_no_minify);
+
+    if ($processed_css_url) {
+        // Note: You might need to adjust the path depending on your web root vs script location
+        // csscrush_file usually returns a web-accessible relative path.
+        echo '<link rel="stylesheet" href="' . htmlspecialchars($processed_css_url) . '" type="text/css" media="all">' . "\n";
+    } else {
+        echo "<!-- CSS Processing Error: csscrush_file failed -->\n";
+    }
+    echo "\n\n";
+
+
+    // --- Example 5: Setting other options (e.g., source maps, output dir) ---
+    echo "<!-- CSS With Source Map (implies no minification often) -->\n";
+    // Note: Source maps generally work best with unminified code for debugging.
+    // CSS Crush might automatically disable minification if source maps are enabled.
+    // Check the specific version's documentation if needed.
+    $options_sourcemap = [
+        'source_map' => true,
+        'minify'     => false, // Be explicit if you want readable output + map
+        'output_dir' => APP_ROOT . '/css-cache', // Specify a writable cache directory
+        'versioning' => 'query', // Add ?v=... query string for cache busting
+    ];
+    // Ensure the output directory exists and is writable by the web server!
+    $outputDir = APP_ROOT . '/css-cache';
+    if (!is_dir($outputDir)) {
+        mkdir($outputDir, 0775, true); // Create recursively with appropriate permissions
+    }
+    if (!is_writable($outputDir)) {
+         error_log("CSS Crush output directory is not writable: " . $outputDir);
+         echo "<!-- CSS Processing Error: Output directory not writable -->";
+    } else {
+        echo csscrush_tag($inputFile, $options_sourcemap);
+    }
+    echo "\n\n";
+
+    ?>
+</pre>
+***
+
 P.S.: You should not minimize already prefixed files ! Leave them in the styles.css and make a seperate stylecrush.css for unprefixed files
