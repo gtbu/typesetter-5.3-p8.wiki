@@ -94,27 +94,27 @@ Examples :
 By default, when CSS Crush encounters an @import rule pointing to a local CSS file 
 (using a relative or absolute filesystem path), it will:
 
-    Locate the File: It finds the CSS file specified in the @import rule 
+**  Locate the File: It finds the CSS file specified in the @import rule 
     (relative to the file containing the @import).
 
-    Read the Content: It reads the entire content of the imported file.
+**  Read the Content: It reads the entire content of the imported file.
 
-    Process the Content: It processes the imported CSS just like the main file. This means:
+**  Process the Content: It processes the imported CSS just like the main file. This means:
 
-        Variables are resolved.
+    * Variables are resolved.
 
-        Mixins are expanded.
+    * Mixins are expanded.
 
-        Vendor prefixes are added where needed.
+    * Vendor prefixes are added where needed.
 
-        Other CSS Crush features are applied.
+    * Other CSS Crush features are applied.
 
 Nested @import rules within that file are also processed recursively.
 
-- Inline the Content: It takes the processed content from the imported file and inserts it 
+* Inline the Content: It takes the processed content from the imported file and inserts it 
 directly into the main output CSS file, replacing the original @import rule.
 
-- Handle Media Queries: If the @import rule had media queries associated with it (e.g., @import url("print.css") print;), 
+* Handle Media Queries: If the @import rule had media queries associated with it (e.g., @import url("print.css") print;), 
 CSS Crush is smart enough to wrap the entire imported and processed content within the corresponding @media block 
 (e.g., @media print { /* content of print.css */ }).
 
@@ -131,6 +131,10 @@ it does not try to fetch and process that remote file. Instead:
 - Moves it to the Top: According to the CSS specification, @import rules (except for @charset) must come before any 
 other rules in a stylesheet. CSS Crush respects this and moves all unprocessed external @import rules to the very 
 beginning of the final output file.
+
+*  File Not Found: If a local @import points to a file that doesn't exist or isn't readable, CSS Crush will likely generate a warning or error (depending on configuration) and skip that import.
+
+*  Circular Imports: CSS Crush has protection against circular imports (e.g., a.css imports b.css, and b.css imports a.css) to prevent infinite loops. It will typically detect this and stop processing the loop.
 </pre>
 
 ***
