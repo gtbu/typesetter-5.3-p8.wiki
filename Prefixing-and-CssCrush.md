@@ -91,9 +91,11 @@ Examples :
 </pre>
 ***
 <pre>
-By default, when CSS Crush encounters an @import rule pointing to a local CSS file (using a relative or absolute filesystem path), it will:
+By default, when CSS Crush encounters an @import rule pointing to a local CSS file 
+(using a relative or absolute filesystem path), it will:
 
-    Locate the File: It finds the CSS file specified in the @import rule (relative to the file containing the @import).
+    Locate the File: It finds the CSS file specified in the @import rule 
+    (relative to the file containing the @import).
 
     Read the Content: It reads the entire content of the imported file.
 
@@ -109,27 +111,29 @@ By default, when CSS Crush encounters an @import rule pointing to a local CSS fi
 
 Nested @import rules within that file are also processed recursively.
 
-- Inline the Content: It takes the processed content from the imported file and inserts it directly into the main output CSS file, replacing 
-the original @import rule.
+- Inline the Content: It takes the processed content from the imported file and inserts it 
+directly into the main output CSS file, replacing the original @import rule.
 
 - Handle Media Queries: If the @import rule had media queries associated with it (e.g., @import url("print.css") print;), 
 CSS Crush is smart enough to wrap the entire imported and processed content within the corresponding @media block 
 (e.g., @media print { /* content of print.css */ }).
 
-Benefit: This behavior is generally desirable because it combines multiple CSS files into a single file, reducing the number of HTTP requests 
-the browser needs to make, which improves page load performance.
+Benefit: This behavior is generally desirable because it combines multiple CSS files into a single file, 
+reducing the number of HTTP requests the browser needs to make, which improves page load performance.
 
 - Handling External Imports (URLs) -
 
-If CSS Crush encounters an @import rule that points to an external URL (e.g., https://, http://, or protocol-relative //), it does not try to fetch 
-and process that remote file. Instead:
+If CSS Crush encounters an @import rule that points to an external URL (e.g., https://, http://, or protocol-relative //), 
+it does not try to fetch and process that remote file. Instead:
 
 - Leaves it As-Is: It keeps the @import url(...) rule intact.
 
-- Moves it to the Top: According to the CSS specification, @import rules (except for @charset) must come before any other rules in a stylesheet. 
-CSS Crush respects this and moves all unprocessed external @import rules to the very beginning of the final output file.
+- Moves it to the Top: According to the CSS specification, @import rules (except for @charset) must come before any 
+other rules in a stylesheet. CSS Crush respects this and moves all unprocessed external @import rules to the very 
+beginning of the final output file.
 </pre>
 
 ***
 
-P.S.: You should not minimize already prefixed files ! Leave them in the styles.css and make a seperate stylecrush.css for unprefixed files
+P.S.: You should not minimize already prefixed files ! Leave them in the styles.css and make a seperate stylecrush.css 
+for unprefixed files
