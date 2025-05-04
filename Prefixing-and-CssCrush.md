@@ -123,18 +123,21 @@ reducing the number of HTTP requests the browser needs to make, which improves p
 
 - Handling External Imports (URLs) -
 
-If CSS Crush encounters an @import rule that points to an external URL (e.g., https://, http://, or protocol-relative //), 
+If CSS Crush encounters an @import rule that points to an external URL 
+(e.g., https://, http://, or protocol-relative //), 
 it does not try to fetch and process that remote file. Instead:
 
 - Leaves it As-Is: It keeps the @import url(...) rule intact.
 
-- Moves it to the Top: According to the CSS specification, @import rules (except for @charset) must come before any 
-other rules in a stylesheet. CSS Crush respects this and moves all unprocessed external @import rules to the very 
-beginning of the final output file.
+- Moves it to the Top: According to the CSS specification, @import rules (except for @charset) must come 
+before any other rules in a stylesheet. CSS Crush respects this and moves all unprocessed external 
+@import rules to the very beginning of the final output file.
 
-*  File Not Found: If a local @import points to a file that doesn't exist or isn't readable, CSS Crush will likely generate a warning or error (depending on configuration) and skip that import.
+*  File Not Found: If a local @import points to a file that doesn't exist or isn't readable, CSS Crush 
+will likely generate a warning or error (depending on configuration) and skip that import.
 
-*  Circular Imports: CSS Crush has protection against circular imports (e.g., a.css imports b.css, and b.css imports a.css) to prevent infinite loops. It will typically detect this and stop processing the loop.
+*  Circular Imports: CSS Crush has protection against circular imports (e.g., a.css imports b.css, and 
+b.css imports a.css) to prevent infinite loops. It will typically detect this and stop processing the loop.
 </pre>
 
 ***
