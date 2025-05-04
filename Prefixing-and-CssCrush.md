@@ -4,11 +4,10 @@ Typesetter runs also at shared hostings without node.js, and therefore the use o
 
 * For Css is the solution to use an inbuilt prefixer like CssCrush or to use an [online-prefixer](https://autoprefixer.github.io/)
 
-Typesetter has under include/thirdparty/css-crush a minimizer and prefixer [Csscrush](https://github.com/gtbu/css-crush-p8), 
+Typesetter has under include/thirdparty/css-crush a **minimizer and prefixer** [Csscrush](https://github.com/gtbu/css-crush-p8), 
 which is not yet implemented in demo-themes.  
 
 You have to initialize it in a template (settings.php) with
-
 <code>
 require_once ('include/thirdparty/css-crush/CssCrush.php');
 
@@ -19,7 +18,6 @@ and call it in the template with
 $file1 = __DIR__ . '/stylecrush.css';  (better ->  colordir)
 
 echo csscrush_tag($file1); 
-
 </code>
 
 ***
