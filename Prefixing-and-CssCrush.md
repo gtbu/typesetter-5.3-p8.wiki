@@ -4,7 +4,8 @@ Typesetter runs also at shared hostings without node.js, and therefore the use o
 
 * For Css is the solution to use an inbuilt prefixer like CssCrush or to use an [online-prefixer](https://autoprefixer.github.io/)
 
-Typesetter has under include/thirdparty/css-crush a minimizer and prefixer [Csscrush](https://github.com/gtbu/css-crush-p8), which is not yet implemented in demo-themes.  
+Typesetter has under include/thirdparty/css-crush a minimizer and prefixer [Csscrush](https://github.com/gtbu/css-crush-p8), 
+which is not yet implemented in demo-themes.  
 
 You have to initialize it in a template (settings.php) with
 
@@ -114,8 +115,9 @@ Nested @import rules within that file are also processed recursively.
 * Inline the Content: It takes the processed content from the imported file and inserts it 
 directly into the main output CSS file, replacing the original @import rule.
 
-* Handle Media Queries: If the @import rule had media queries associated with it (e.g., @import url("print.css") print;), 
-CSS Crush is smart enough to wrap the entire imported and processed content within the corresponding @media block 
+* Handle Media Queries: If the @import rule had media queries associated with it 
+(e.g., @import url("print.css") print;), CSS Crush is smart enough to wrap the entire imported and 
+processed content within the corresponding @media block 
 (e.g., @media print { /* content of print.css */ }).
 
 Benefit: This behavior is generally desirable because it combines multiple CSS files into a single file, 
