@@ -5,9 +5,11 @@ Typesetter runs also at shared hostings without node.js, and therefore the use o
 * For Css is the solution to use an inbuilt prefixer like CssCrush or to use an [online-prefixer](https://autoprefixer.github.io/)
 
 Typesetter has under include/thirdparty/css-crush a **minimizer and prefixer** [Csscrush](https://github.com/gtbu/css-crush-p8), 
-which is not yet implemented in demo-themes.  
+which is not yet implemented in Typesetter - demo-themes.  
 
-You have to initialize it in a template (settings.php) with
+A documentation is at [Echoplex](https://the-echoplex.net/csscrush/).
+
+You have to initialize it in a theme (for example in settings.php) with
 <code>
 require_once ('include/thirdparty/css-crush/CssCrush.php');
 
@@ -23,6 +25,13 @@ echo csscrush_tag($file1);
 ***
 <pre>
 Examples :
+
+$options = [
+    'minify' => true,         // Keep minimization enabled (default)
+    'vendor-target' => 'none',  // Crucial: Disable vendor prefixing
+    'boilerplate' => false,     // Optional: Remove the header comment
+];
+
     // --- Example 1: Default Behavior (Minified) ---
     // You don't *need* to pass options if you want the defaults,
     // but being explicit can be clearer.
