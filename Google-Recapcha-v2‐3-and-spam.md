@@ -2,6 +2,8 @@ Typesetter still uses the newest Google recaptcha v2 and not yet v3. You have to
 
 * You can get the [both numbers at Google](https://www.google.com/recaptcha/admin/create) or reCAPTCHA keys [for websites multilang](https://cloud.google.com/recaptcha/docs/create-key-website)
 
+Recaptcha does not function if a provider has disabled sockets (example : free bplaced.net ).
+
 ***
 
 For implementation of the new ["recaptcha v3"](https://developers.google.com/recaptcha/docs/v3)  You can add the html-code of the following examples with "ckeditor -> source-code" into the contact-page and the necessary php-code into the settings.php (also links to javascript-files) , which You will find parallel to the template.php of the selected theme. 
