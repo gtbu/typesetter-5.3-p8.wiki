@@ -60,7 +60,6 @@ Line 32 ...... <br />         'mail_method'	=> '', <br />
 
 
  If You want to see details of the protocol , You can add    $this->SMTPDebug = 2; ( or 3 ) behind line 26 or 27
-***
 
 *** 
 ### DKIM : Safety for pishing 
@@ -77,6 +76,8 @@ Purpose of DKIM Domain
 *    Verifies email integrity, ensuring it hasn't been altered in transit
 
 Is used for reputation and deliverability, as reputation can be tracked per DKIM domain. During DKIM setup, the domain owner generates a cryptographic key pair. The private key is used to sign emails, while the public key is published in a DNS TXT record under this DKIM domain so recipients can verify the signature
+
+* You can generate a DKIM key pair manually using utilities such as openssl on your server or use an online DKIM generator (e.g. PowerDMARC, EasyDMARC)
 
 * In summary:
 
