@@ -77,7 +77,7 @@ Purpose of DKIM Domain
 
 Is used for reputation and deliverability, as reputation can be tracked per DKIM domain. During DKIM setup, the domain owner generates a cryptographic key pair. The private key is used to sign emails, while the public key is published in a DNS TXT record under this DKIM domain so recipients can verify the signature
 
-* You can generate a DKIM key pair manually using utilities such as openssl on your server or use an online DKIM generator (e.g. PowerDMARC, EasyDMARC)
+* You can generate a DKIM key pair manually using utilities such as openssl on your server or use an online DKIM generator (e.g. PowerDMARC, EasyDMARC). The private key remains secret and is stored on your mail server (e.g. in the configuration of Postfix, Exim or similar).
 
 * In summary:
 
