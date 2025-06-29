@@ -63,14 +63,12 @@ Line 32 ...... <br />         'mail_method'	=> '', <br />
 ***
 
 *** 
-### Safety for pishing etc. : 
+### DKIM : Safety for pishing 
 If You use a personal email-sender, you should make a [Dns - DKIM-Entry](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) into the dns of your domain and in php-mailer : $mail->DKIM_domain = 'example.com';
 
+*    This means the outgoing email will be signed as coming from the "example.com" domain.
 
-
-    This means the outgoing email will be signed as coming from the "example.com" domain.
-
-    The recipient's mail server will check the DKIM signature against the public key in the DNS record for example.com
+*   The recipient's mail server will check the DKIM signature against the public key in the DNS record for example.com
  (specifically, a subdomain like default._domainkey.example.com).
 
 Purpose of DKIM Domain
@@ -78,7 +76,8 @@ Purpose of DKIM Domain
 
 *    Verifies email integrity, ensuring it hasn't been altered in transit
 
-Is used for reputation and deliverability, as reputation can be tracked per DKIM domain
+Is used for reputation and deliverability, as reputation can be tracked per DKIM domain. During DKIM setup, the domain owner generates a cryptographic key pair. The private key is used to sign emails, while the public key is published in a DNS TXT record under this DKIM domain so recipients can verify the signature
+
 * In summary:
 
 $mail->DKIM_domain should be set to the domain name for which you have published the DKIM public key in DNS, and which you want to claim authorship of the signed emails
