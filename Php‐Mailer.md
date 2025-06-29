@@ -62,7 +62,9 @@ Line 32 ...... <br />         'mail_method'	=> '', <br />
  If You want to see details of the protocol , You can add    $this->SMTPDebug = 2; ( or 3 ) behind line 26 or 27
 ***
 
-*** Safety for pishing etc. : If You use a personal email-sender, you should make a [Dns - DKIM-Entry](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) into the dns of your domain and in php-mailer : $mail->DKIM_domain = 'example.com';
+*** 
+### Safety for pishing etc. : 
+If You use a personal email-sender, you should make a [Dns - DKIM-Entry](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) into the dns of your domain and in php-mailer : $mail->DKIM_domain = 'example.com';
 
 
 
