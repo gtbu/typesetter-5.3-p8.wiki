@@ -4,6 +4,8 @@ Typesetter still uses the newest Google recaptcha v2 and not yet v3. You have to
 
 Recaptcha does not function if a provider has disabled sockets (example : free bplaced.net ).
 
+
+***  Google migrates Recaptcha to the cloud . From 2026 recaptcha costs after 10000 hits.
 ***
 
 For implementation of the new ["recaptcha v3"](https://developers.google.com/recaptcha/docs/v3)  You can add the html-code of the following examples with "ckeditor -> source-code" into the contact-page and the necessary php-code into the settings.php (also links to javascript-files) , which You will find parallel to the template.php of the selected theme. 
