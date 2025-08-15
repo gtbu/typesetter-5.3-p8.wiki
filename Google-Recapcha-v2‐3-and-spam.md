@@ -6,7 +6,7 @@ Recaptcha does not function if a provider has disabled sockets (example : free b
 
 
 ***  Google migrates Recaptcha to the cloud . From 2026 recaptcha costs after [10000 hits](https://cloud.google.com/recaptcha/docs/compare-tiers). 
-You can [modify your keys](https://cloud.google.com/recaptcha/docs/manage-keys) at google-clous. <br>
+You can delete or [modify your keys](https://cloud.google.com/recaptcha/docs/manage-keys) at google-cloud. <br>
 There are also several [alternatives](https://zyszys.github.io/awesome-captcha/).
 ***
 
