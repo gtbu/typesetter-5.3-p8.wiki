@@ -1,6 +1,6 @@
 Typesetter has under "Available plugins" an anti-spam-plugin which You can install manually. It implements a mask with a cryptokey.
 
-Typesettercms has also inbuilt Google recaptcha. Ii still uses  Google recaptcha v2 and not yet v3. You have to paste the 2 encrypted numbers of Google domain registration into the bottom mail fields.
+Typesettercms has also inbuilt Google recaptcha. It still uses Google recaptcha v2 (2 variants) and not yet v3. You have to paste the 2 encrypted numbers of Google domain registration into the bottom mail fields.
 
 * You can get the [both numbers at Google](https://www.google.com/recaptcha/admin/create) or reCAPTCHA keys [for websites multilang](https://cloud.google.com/recaptcha/docs/create-key-website)
 
