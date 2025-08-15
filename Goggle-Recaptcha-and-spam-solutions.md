@@ -25,6 +25,6 @@ For implementation of the new ["recaptcha v3"](https://developers.google.com/rec
 
 ***
 
-Another protection is a Apache-Filter like [SpamAssassin](https://de.wikipedia.org/wiki/SpamAssassin).
+Another protection is an Apache-Filter like [SpamAssassin](https://en.wikipedia.org/wiki/Apache_SpamAssassin).
 
 *** However, there is one type of spam that cannot be controlled, namely the entry of form data via East Asian or Russian hotlines!
