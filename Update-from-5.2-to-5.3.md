@@ -2,7 +2,7 @@ How to update from very old versions is described in the [Wiki of version 5.2](h
 
 * For an update from 5.2 to 5.3 You should at first make a backup under "Tools -> Export". 
 
-* Then Exchange the include-directory with the include-directory of the version 5.3.
+* Then exchange the include-directory with the include-directory of the version 5.3.
 
 * After This You should exchange the addons and the themes in their directories.
 
