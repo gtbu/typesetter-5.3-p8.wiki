@@ -1,4 +1,4 @@
-In PHP 8.1 and later versions the function strftime [is deprecated](https://www.php.net/manual/de/function.strftime.php) . In 8/25 the Symfony polyfilles were added to version 5.3.1.
+In PHP 8.1 and later versions the function strftime [is deprecated](https://www.php.net/manual/de/function.strftime.php) . In 8/25 the Symfony polyfills were added to version 5.3.1 to improve compatibility with older plugins.
 
 strftime([string] $format, [?] [int] $timestamp = [null]: [string]|[false]
 
