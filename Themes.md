@@ -1,6 +1,6 @@
-Most of the inbuilt themes are based on Bootstrap.
+Most of the inbuilt [themes](https://github.com/gtbu/Typesetter5.2/wiki/Theme-Dev-%E2%80%93-Layouts) are based on Bootstrap.
 
-1. The inbuilt Less-Compiler can handle Bootstrap 3
+1. The inbuilt Less-Compiler can handle Bootstrap 3 
 
 2. The inbuilt Scssphp-Compiler can handle Bootstrap 3 to 5.3 : 
 
