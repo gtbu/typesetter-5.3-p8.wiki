@@ -1,7 +1,7 @@
 * Typesetter 5.2 uses Phpmailer 5.2.7. 
 * Typesetter 5.3 p8.3 has now phpmailer 6.9.1 :
 
-*** php-mail() ist aus DMARC-Gründen tot. **
+#   php-mail() ist aus DMARC-Gründen tot. 
 
 The configuration has 4 main - parameters and can be tricky (several fields): 
 
