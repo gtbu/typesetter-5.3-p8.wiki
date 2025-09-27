@@ -89,20 +89,13 @@ $mail->DKIM_domain should be set to the domain name for which you have published
 # DMARC 
 Email providers (like mail.de, but also recipients like GMX, Gmail, etc.) have tightened their security policies (DMARC).
 
-The old, insecure php-mail() function is blocked because the emails look like fakes. Authenticated SMTP sending fails if the password in the CMS is no longer current or an app password is required.
+The old, insecure php-mail() function is blocked because the emails look like fakes. Authenticated SMTP sending fails if the password in the CMS is no longer current or an app password is required. The php-mail() function an option has become unusable for professional use.
 
-Not a single email leaves your website reliably anymore. This affects everything: contact forms, system notifications, and most importantly, password reset links.
+Not a single email leaves your website reliably anymore. This affects everything: contact forms, system notifications, and most importantly, password reset links. 
 
-So your observation is not "just another problem," but the most serious consequence of the original problem.
-This underscores the urgency of implementing a working solution.
+The solution is to set up a secure and authenticated SMTP method to restore basic website functionality. My strongest recommendation remains the option of a dedicated email account that supports app passwords.
 
-You can no longer consider the php-mail() function an option. It has become unusable for professional use.
-
-The solution is still the same, but its importance has now become even clearer. You'll need to set up a secure and authenticated SMTP method to restore basic website functionality.
-
-My strongest recommendation remains the option of a dedicated email account that supports app passwords.
-
-Concrete action plan:
+* Concrete action plan (here for free gmail)
 
 Take 10 minutes and create a new, free Google account, for example. 
 
@@ -112,7 +105,7 @@ Enable two-factor authentication (2FA) for this new account. This is mandatory t
 
 Create an app password. Google will give you a 16-character string without spaces. Copy it.
 
-Go to the Typesetter  configuration. Enter the following SMTP information:
+- Go to the Typesetter  configuration. Enter the following SMTP information:
 
 SMTP Server: smtp.gmail.com
 
