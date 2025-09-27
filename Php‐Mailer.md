@@ -104,13 +104,15 @@ My strongest recommendation remains the option of a dedicated email account that
 
 Concrete action plan:
 
-Take 10 minutes and create a new, free Google account, for example. Name it something like mailer.yourwebsite@gmail.com. This account will be used exclusively for sending emails from your website.
+Take 10 minutes and create a new, free Google account, for example. 
+
+Name it something like mailer.yourwebsite@gmail.com. This account will be used exclusively for sending emails from your website.
 
 Enable two-factor authentication (2FA) for this new account. This is mandatory to unlock the next step.
 
 Create an app password. Google will give you a 16-character string without spaces. Copy it.
 
-Go to the Typesetter and Cmsimple configuration. Enter the following SMTP information:
+Go to the Typesetter  configuration. Enter the following SMTP information:
 
 SMTP Server: smtp.gmail.com
 
