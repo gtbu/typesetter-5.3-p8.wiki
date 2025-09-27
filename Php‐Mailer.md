@@ -123,3 +123,5 @@ Username: mailer.yourwebsite@gmail.com (your full new Gmail address)
 Password: The 16-character app password you just generated (NOT the main Google Account password).
 
 Once you've set this up, all of your website's email features—contact forms, system messages, and especially the "Forgot Password" feature—will work reliably and securely again. This solves all of the problems described above in one fell swoop.
+
+P.S. ....or choose an email-provider without such strong security (but how long ?)
