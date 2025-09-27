@@ -1,7 +1,7 @@
 * Typesetter 5.2 uses Phpmailer 5.2.7. 
 * Typesetter 5.3 p8.3 has now phpmailer 6.9.1 :
 
-#   php-mail() ist aus DMARC-Gründen tot. 
+### php-mail() is often out of DMARC-Reasons dead  
 
 The configuration has 4 main - parameters and can be tricky (several fields): 
 
@@ -86,3 +86,38 @@ Is used for reputation and deliverability, as reputation can be tracked per DKIM
 $mail->DKIM_domain should be set to the domain name for which you have published the DKIM public key in DNS, and which you want to claim authorship of the signed emails
 
 ***
+# DMARC 
+Email providers (like mail.de, but also recipients like GMX, Gmail, etc.) have tightened their security policies (DMARC).
+
+The old, insecure php-mail() function is blocked because the emails look like fakes. Authenticated SMTP sending fails if the password in the CMS is no longer current or an app password is required.
+
+Not a single email leaves your website reliably anymore. This affects everything: contact forms, system notifications, and most importantly, password reset links.
+
+So your observation is not "just another problem," but the most serious consequence of the original problem.
+This underscores the urgency of implementing a working solution.
+
+You can no longer consider the php-mail() function an option. It has become unusable for professional use.
+
+The solution is still the same, but its importance has now become even clearer. You'll need to set up a secure and authenticated SMTP method to restore basic website functionality.
+
+My strongest recommendation remains the option of a dedicated email account that supports app passwords.
+
+Concrete action plan:
+
+Take 10 minutes and create a new, free Google account, for example. Name it something like mailer.yourwebsite@gmail.com. This account will be used exclusively for sending emails from your website.
+
+Enable two-factor authentication (2FA) for this new account. This is mandatory to unlock the next step.
+
+Create an app password. Google will give you a 16-character string without spaces. Copy it.
+
+Go to the Typesetter and Cmsimple configuration. Enter the following SMTP information:
+
+SMTP Server: smtp.gmail.com
+
+SMTP Port: 465 (with SSL/TLS) or 587 (with STARTTLS). Both work with Google.
+
+Username: mailer.yourwebsite@gmail.com (your full new Gmail address)
+
+Password: The 16-character app password you just generated (NOT the main Google Account password).
+
+Once you've set this up, all of your website's email features—contact forms, system messages, and especially the "Forgot Password" feature—will work reliably and securely again. This solves all of the problems described above in one fell swoop.
