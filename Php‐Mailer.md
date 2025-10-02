@@ -3,7 +3,7 @@
 
 ### php-mail() is often out of [DMARC](https://github.com/gtbu/Typesetter-5.3-p8/wiki/Php%E2%80%90Mailer#dmarc)-Reasons dead  
 
-The configuration has 4 main - parameters and can be tricky (several fields): 
+The advanded configuration with smtp has 4 main - parameters and can be tricky (several fields): 
 
 ![SMTP-Contact](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Addons/contact-smtp.jpg)
 
