@@ -30,7 +30,7 @@ The as attribute specifies the type of resource being sent (e.g., style for CSS,
 
 Your web server must be configured for HTTP/2 for this to work.
 
- `````
+````
   header("Link: </css/styles.css>; rel=preload; as=style", false);
   header("Link: </images/site/logo--red.svg>; rel=preload; as=image", false);
 ````
