@@ -30,7 +30,11 @@ The as attribute specifies the type of resource being sent (e.g., style for CSS,
 
 Your web server must be configured for HTTP/2 for this to work.
 
+ `````
+  header("Link: </css/styles.css>; rel=preload; as=style", false);
+  header("Link: </images/site/logo--red.svg>; rel=preload; as=image", false);
+````
 
 * [PHP and Server Push: Using HTTP/2 and Web Push with PHP](https://reintech.io/blog/php-and-server-push-using-http2-and-web-push-with-php)
 
-* [Web push php](https://github.com/web-push-libs/web-push-php) -lib
+* [Web push php](https://github.com/web-push-libs/web-push-php) -lib + [example](https://github.com/Minishlink/web-push-php-example)
