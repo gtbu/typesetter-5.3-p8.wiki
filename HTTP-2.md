@@ -37,4 +37,10 @@ Your web server must be configured for HTTP/2 for this to work.
 
 * [PHP and Server Push: Using HTTP/2 and Web Push with PHP](https://reintech.io/blog/php-and-server-push-using-http2-and-web-push-with-php)
 
-* [Web push php](https://github.com/web-push-libs/web-push-php) -lib + [example](https://github.com/Minishlink/web-push-php-example)
+## Push Api 
+
+Web push is a technology that enables web applications to deliver messages to a user's device, even when they aren't actively using the application. This is especially useful for delivering real-time updates, alerts, or other important information in a timely manner.
+
+* [Mozilla Push Api](https://developer.mozilla.org/en-US/docs/Web/API/Push_API)
+
+* [Web push php](https://github.com/web-push-libs/web-push-php) - lib + [example](https://github.com/Minishlink/web-push-php-example) --- with composer dependencies !
