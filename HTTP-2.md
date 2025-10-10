@@ -12,6 +12,10 @@ header("Link: </css/styles.css>; rel=preload; as=style", false);
 // JavaScript-Datei per Push senden
 header("Link: </js/main.js>; rel=preload; as=script", false);
 ?>
+
+// Image-Datei per Push senden
+header("Link: </images/site/logo--red.svg>; rel=preload; as=image", false);
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -29,11 +33,6 @@ The third parameter, false, in the header() function ensures that multiple link 
 The as attribute specifies the type of resource being sent (e.g., style for CSS, script for JavaScript, image for images).
 
 Your web server must be configured for HTTP/2 for this to work.
-
-````
-  header("Link: </css/styles.css>; rel=preload; as=style", false);
-  header("Link: </images/site/logo--red.svg>; rel=preload; as=image", false);
-````
 
 * [PHP and Server Push: Using HTTP/2 and Web Push with PHP](https://reintech.io/blog/php-and-server-push-using-http2-and-web-push-with-php)
 
