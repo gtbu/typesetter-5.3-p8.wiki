@@ -16,8 +16,8 @@ This is the standard Composer command for starting a new project. It will downlo
 
     The --prefer-dist flag downloads the zipped version of the project, which is generally faster.
 
-    Follow the on-screen instructions. 
-    After the files are downloaded, Composer will run the scripts defined in the composer.json, which will display a success message.
+    Follow the on-screen instructions. After the files are downloaded, Composer will run the scripts 
+    defined in the composer.json, which will display a success message.
 
 * Option 2: Cloning the Repository and Installing
 
