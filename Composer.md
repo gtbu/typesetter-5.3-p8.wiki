@@ -1,4 +1,4 @@
-The composer.json file in this project is primarily for autoloading the project's own files, not for managing external dependencies.
+The composer.json file in this project is primarily for autoloading the project's own files, not for managing external dependencies. Composer connects to Packagist !
 
 Here are two common ways to install this Typesetter fork using Composer:
 
