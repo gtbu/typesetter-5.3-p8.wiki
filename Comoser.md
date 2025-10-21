@@ -1,0 +1,54 @@
+The composer.json file in this project is primarily for autoloading the project's own files, not for managing external dependencies.
+
+Here are two common ways to install this Typesetter fork using Composer:
+
+* Option 1: Using create-project (Recommended)
+
+This is the standard Composer command for starting a new project. It will download the repository into a new directory.
+
+    Open your terminal and navigate to the directory where you want to install your project.
+
+    Run the following command:
+           
+    composer create-project gtbu/typesetter-5.3-p8 your-project-name --prefer-dist
+
+    Replace your-project-name with the desired directory name for your project.
+
+    The --prefer-dist flag downloads the zipped version of the project, which is generally faster.
+
+    Follow the on-screen instructions. 
+    After the files are downloaded, Composer will run the scripts defined in the composer.json, which will display a success message.
+
+* Option 2: Cloning the Repository and Installing
+
+This method involves manually cloning the Git repository and then running Composer.
+
+    Open your terminal and navigate to the directory where you want to install your project.
+
+    Clone the repository:
+ ````    
+  git clone https://github.com/gtbu/Typesetter-5.3-p8.git your-project-name
+ ````
+    Replace your-project-name with the desired directory name for your project.
+
+    Navigate into the newly created project directory:
+````    
+  cd your-project-name
+````
+Install with Composer:
+````      
+  composer install
+````  
+  This command will read the composer.json file and set up the autoloader.
+
+* After Installation 
+
+Regardless of the method you choose, the final installation steps are the same and are done through your web browser. 
+
+* As the project's README.md file states:     Upload the extracted contents to your server.
+
+    Using your web browser, navigate to the folder where you uploaded the files.
+
+    Complete the installation form and submit.
+
+In summary, while you can use Composer to download and set up the initial file structure and autoloader, the core installation of this Typesetter fork is a manual process that is completed through the web interface.
