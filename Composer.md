@@ -1,7 +1,7 @@
 Typesettercms 5.3.2 contains a composer.json. The composer.json file in this project was primarily for autoloading the project's own files, not for managing external dependencies. 
 Composer connects now to [Packagist](https://packagist.uihtm.com/packages/gtbu/) !
 
-Here are two common ways to install this Typesetter fork using Composer:
+Here are two common ways to [install](https://github.com/gtbu/Typesetter5.2/wiki/Installation) Typesetter5 using Composer:
 
 * Option 1: Using create-project (Recommended)
 
