@@ -8,7 +8,9 @@ Here are two common ways to install this Typesetter fork using Composer:
 This is the standard Composer command for starting a new project. It will download the repository into a new directory.
     Open your terminal and navigate to the directory where you want to install your project. Run the following command:
 ````          
-    composer create-project gtbu/typesetter-5.3-p8 your-project-name --prefer-dist` (composer create-project gtbu/typesetter-5.3-p8)
+composer create-project gtbu/typesetter-5.3-p8 your-project-name --prefer-dist` 
+
+(composer create-project gtbu/typesetter-5.3-p8)
 ````
 Replace your-project-name with the desired directory name for your project.
 
