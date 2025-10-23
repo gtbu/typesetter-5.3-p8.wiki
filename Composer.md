@@ -51,3 +51,9 @@ Using your web browser, navigate to the folder where you uploaded the files.
 Complete the installation form and submit.
 
 In summary, while you can use Composer to download and set up the initial file structure and autoloader, the core installation of this Typesetter fork is a manual process that is completed through the web interface.
+
+## PSR-4 errors
+There are several reasond why composer may show PSR-4 errors :   
+* Missing Namespace: The code does not declare a namespace. PSR-4 requires classes to be within a namespace to prevent naming conflicts and organize code.
+* File Naming Convention: The filename cssmin_v.1.0.php does not match the class name, cssmin, as required by PSR-4. The standard dictates that the filename must match the class name exactly (case-sensitively) and end with a .php extension. Therefore, the file should be named cssmin.php.[[1](https://www.google.com/url?sa=E&q=https%3A%2F%2Fgithub.com%2Fgtbu%2Ftypesetter-5.3-p8%2Fblob%2Fmain%2Finclude%2Fthirdparty%2Fcssmin_v.1.0.php)]
+*  Directory Structure: PSR-4 uses a directory structure that mirrors the namespace structure. For example, a class with the fully qualified name MyVendor\MyPackage\MyClass would be located in a file at a path like /path/to/project/src/MyPackage/MyClass.php, where MyVendor is mapped to the src directory. The file in question is located in include/thirdparty/, which does not correspond to any namespace.
