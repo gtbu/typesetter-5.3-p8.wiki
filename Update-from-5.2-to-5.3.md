@@ -6,5 +6,7 @@ How to update from very old versions is described in the [Wiki of version 5.2](h
 
 * After This You should exchange the addons and the themes in their directories.
 
-* Problems may arise with some old plugins, which have php-deprecations under php 7.x , which are now bugs in php 8.x.
+* Problems may arise with some old plugins, which have php-deprecations under php 7.x , which are now bugs in php 8.x. 
+
+* Since version 5.3.2, this problem has been largely resolved by the Symfony polyfills (i.e., only old deprecations that already occur in PHP 5 are still relevant).
 
