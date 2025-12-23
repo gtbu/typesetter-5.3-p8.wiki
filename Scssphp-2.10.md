@@ -1,4 +1,4 @@
-Typesettercms uses the inbuilt scssphp - compiler 1.12 which is sufficient for Bootstrap up to 5.3 - but it is not fully DART - compatible. 
+Typesettercms uses the inbuilt scssphp - compiler 1.12 which is sufficient for Bootstrap up to 5.3 - but it is not fully DART - Sass - compatible. 
 
 * The developers at [github /scssphp](https://github.com/scssphp/scssphp) developed a version 2.10 which is almost Dart - compatible. It uses just not one scssphp-directory but several libraries. 
 
