@@ -12,6 +12,8 @@ This is the standard Composer command for starting a new project. It will downlo
 composer create-project gtbu/typesetter-5.3-p8 your-project-name --prefer-dist` 
 
 (composer create-project gtbu/typesetter-5.3-p8)
+
+composer require gtbu/typesetter-5.3-p8  (Here you must be with ssh in the installation-directory)
 ````
 Replace your-project-name with the desired directory name for your project.
 
