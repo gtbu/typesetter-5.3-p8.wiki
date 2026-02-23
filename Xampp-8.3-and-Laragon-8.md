@@ -12,7 +12,7 @@ which you can unpack (7-zip) for installation in a directory like e:\xampp83\ an
 ### For php 8.4 and 8.5 
 _patches of the Apache-files would be necessary_ like replacement old libssh2.dll and more. 
 
-So i recommend [**Laragon 8 portable**](https://github.com/gtbu/laragon/releases/tag/8.0.0) or a licensed version, where You can paste all php-versions under bin/php  and also use apache- and nginx-cersions
+So i recommend [**Laragon 8 portable**](https://github.com/gtbu/laragon/releases/tag/8.0.0) or a licensed version, where You can paste all php-versions under bin/php  and also use apache- and nginx-versions (for usage are video at Youtube).
 
 ***
 
