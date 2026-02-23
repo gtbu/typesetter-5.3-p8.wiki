@@ -1,6 +1,6 @@
 ** The development of Xampp 8.2 has stopped **
 
-* **PHP** : At https://windows.php.net/download/ is for Php 8.3 : VS16 x64 **Thread Safe** - 8.3 -  zip.
+* **PHP** : At https://windows.php.net/download/ is for Php 8.3 : VS16 x64 **Non Thread Safe** - 8.3 -  zip.
 
 * At https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/ is the old [Xampp 8.2.12 portable](xampp-portable-windows-x64-8.2.12-0-VS16.zip)
 which you can unpack (7-zip) for installation in a directory like e:\xampp83\ and start the setup_xampp.bat.
@@ -9,13 +9,14 @@ which you can unpack (7-zip) for installation in a directory like e:\xampp83\ an
 
 * After it go to http://localhost/dashboard/phpinfo.php ans look at the php-version. 
 
-For php 8.4 also patches of the Apache-files are necessary like replacement old libssh2.dll and more. 
+For php 8.4 also patches of the Apache-files would be necessary like replacement old libssh2.dll and more. So i recommend [Laragon 8 portable](https://github.com/gtbu/laragon/releases/tag/8.0.0) or a licesensed version, where You can paste all php-versions under bin/php  and also use apache- and nginx-cersions
 
 ***
 
 *** **Alternatives** are 
 * Xampp Lite 8.3 ** https://sourceforge.net/projects/xampplite/files/8.3/8.3.14/x64/  (portable) 
 * Xampp Lite 8.4 ** https://sourceforge.net/projects/xampplite/files/8.4/8.4.1/x64/php-man-de/ (portable) 
+Xammp-Lite needs a nts-php-version !
 * https://www.wampserver.com/en/download-wampserver-64bits/ Wamp Server 3.3.7 (filehorse) 
 
 ** **Please do not to forget** ** : In the php.ini **activate** gd (for php 7 : gd2), intl and zip-extensions -- in lines 944, 947 and 975 of php.ini (remove the ;)
