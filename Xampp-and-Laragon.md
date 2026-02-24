@@ -12,7 +12,7 @@ which you can unpack (7-zip) for installation in a directory like e:\xampp83\ an
 ### For php 8.3 , 8.4 and 8.5 
 _patches of the Apache-files would be necessary_ like replacement old libssh2.dll and more. 
 
-So i recommend [**Laragon 8 portable**](https://github.com/leokhoa/laragon/releases/tag/8.1.0) or a licensed version, where You can paste all php-versions under bin/php  and also use apache- and nginx-versions (for usage are demo-videos at Youtube).
+So i recommend [**Laragon 8 portable**](https://github.com/leokhoa/laragon/releases/tag/8.1.0) or a licensed version, where You can paste all php-versions under bin/php  and also use apache- and nginx-versions (for usage are demo-videos at Youtube). If You have the error that intl is not installed, please add a [nts-php-version](https://windows.php.net/downloads/releases/) under bin/php und configure Laragon tu use it.
 
 ***
 
