@@ -21,6 +21,12 @@ The --prefer-dist flag downloads the zipped version of the project, which is gen
 
 Follow the on-screen instructions. After the files are downloaded, Composer will run the scripts defined in the composer.json, which will display a success message.
 
+**If Composer asks for sudo**, it is usually due to one of these two reasons:
+
+Point A: You are in a directory (e.g., /var/www/html) owned by the root user, but you are logged in as a normal user.
+
+Point B: Your Composer cache (~/.composer) is owned by root because you previously used sudo composer.
+
 * Option 2: Cloning the Repository and Installing
 
 This method involves manually cloning the Git repository and then running Composer.
