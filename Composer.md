@@ -23,7 +23,7 @@ Follow the on-screen instructions. After the files are downloaded, Composer will
 
 **If Composer asks for sudo**, it is usually due to one of these two reasons:
 
-Point A: You are in a directory (e.g., /var/www/html) owned by the root user, but you are logged in as a normal user.
+Point A: You are in a directory (e.g., /var/www/html) owned by the root user, but you are logged in as a normal user.(:  cd /var/www/html/my-project)
 
 Point B: Your Composer cache (~/.composer) is owned by root because you previously used sudo composer.
 
