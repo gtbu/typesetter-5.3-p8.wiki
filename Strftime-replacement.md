@@ -2,7 +2,7 @@ In PHP 8.1 and later versions the function strftime [is deprecated](https://www.
 
 strftime([string] $format, [?] [int] $timestamp = [null]: [string]|[false]
 
-* To sustain compatibility with old plugins, the old strftime was replaced with an emulated function strftime und added as [strftime.php](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/include/thirdparty/time/strftime.php), so that old code still functions.
+* To sustain compatibility with old plugins, the old strftime was replaced with an emulated function strftime und added as [strftime.php](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/include/thirdparty/time/strftime.php), so that old code still functions. Of Course this polyfill is can not be a full replacement - the original strftime was written as a huge lib for apache.
 
 * You can instead use the DateTimeImmutable class to achieve similar functionality as the strftime() function.
 
