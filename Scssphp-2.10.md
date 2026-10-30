@@ -7,12 +7,12 @@ Typesettercms uses the inbuilt scssphp - compiler 1.12 which is sufficient for B
 Renname /include/tool/Output/Css2.10.php to Css.php (before Css.php to Css1.12.php)
 
 ## Bootstrap 6
-Mit scssphp in Version 2.1 ist Bootstrap 6 direkt leider nicht kompilierbar.
+Bootstrap 6 cannot be compiled directly using version 2.1 of scssphp.
 
-Das hat einen technischen Grund:
+There is a technical reason for this:
 
-Das Sass-Modulsystem (@use / @forward): Bootstrap 6 setzt konsequent und vollständig auf das offizielle, moderne Sass-Modulsystem (@use und @forward).
+The Sass module system (@use / @forward): Bootstrap 6 relies consistently and entirely on the official, modern Sass module system (@use and @forward).
 
-Die Einschränkung von scssphp: Der PHP-basierte Compiler scssphp (selbst in Version 2.x) unterstützt dieses moderne @use-Modulsystem strukturell nicht (bekannterweise bricht er beim ersten @use-Befehl mit einer Fehlermeldung wie „Sass modules are not implemented yet“ ab). Er unterstützt im Wesentlichen nur das alte @import-Verfahren, das Bootstrap noch bis Version 5 genutzt hat.
+The limitation of scssphp: The PHP-based compiler scssphp (even in version 2.x) does not structurally support this modern @use module system (it is known to fail upon encountering the first @use command, throwing an error such as "Sass modules are not implemented yet"). It essentially only supports the legacy @import method, which Bootstrap used up until version 5.
 
-* Es bleibt nur die Rückkehr zu css (oder die remote Kompilierung über einen Dart-Server)
+* The only remaining options are to revert to using CSS (or to perform remote compilation via a Dart server).
