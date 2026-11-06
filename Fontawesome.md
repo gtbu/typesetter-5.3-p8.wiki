@@ -4,7 +4,7 @@ Typesettercms uses Fontawesome 4.7, which is old but in most cases sufficient [3
 
 * There is also a v6.6 "plugin for ckeditor":https://github.com/gtbu/ckeditor-fa42 (plugin.js line 22  fa42Path: '//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css',....) , which does not install the Fa6-css in the theme - just add : common::LoadComponents( 'fontawesome6' );
 
-1. The **Bootstrap4-theme** has in its heading 5 icons (in : installcheck.php and in include/install/Tools.php line 478 and  evtl. - if You just updated the include-directory - also in data/_extra/Header_SocialMedia/page.php) with the code :
+1. The **Bootstrap4-theme** has (until 11/2026) in its heading 5 icons (in : installcheck.php and in include/install/Tools.php line 478 and  evtl. - if You just updated the include-directory - also in data/_extra/Header_SocialMedia/page.php) with the code :
 ````
   <a title="Twitter" class="fa fa-twitter" target="blank" href="https://twitter.com">‌</a>   //6.6  fa-brands fa-x-twitter
   <a title="facebook" class="fa fa-facebook" target="blank" href="https://www.facebook.com">‌</a>   //6.6  fa-brands fa-facebook
