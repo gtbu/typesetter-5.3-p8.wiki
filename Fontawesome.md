@@ -24,7 +24,7 @@ Typesettercms uses Fontawesome 4.7, which is old but in most cases sufficient [3
 
 3. In the **3 functions.php of the 3 subthemes** of the bootstrap4 - theme stands : 20  common::LoadComponents('bootstrap4-js,fontawesome');  --- which has to be replaced by common::LoadComponents('bootstrap4-js,fontawesome6');
 
-* P.S. You should have the newest include/tool/Output/combine.php** and the updated thirdparty/fontawesome and thirdparty/js directories !
+* P.S. You should have the newest **include/tool/Output/combine.php** and the updated thirdparty/fontawesome and thirdparty/js directories !
 
 * An alternative is a bootstrap-icon : https://icons.getbootstrap.com/icons/twitter-x/    --- or also very simple a white X
 < i class="fa fa-times" style="color: white; font-size:18px;"></i> 
