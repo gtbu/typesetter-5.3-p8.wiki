@@ -15,17 +15,6 @@ Typesettercms uses Fontawesome 4.7, which is old but in most cases sufficient [3
 ````
 (Fa 6.6 also : fa-solid fa-triangle-exclamation // fa-solid fa-check  // fa-solid fa-envelope  //  fa-solid fa-phone  )
 
-In the newest Bootstrap 4 -theme of 11/2026 the Fa-icons-code has been changed to bootstrap-icons.  The install/Tools.php has been modified and bootstrap icon is loaded in the template.php with  common::LoadComponents('bt5-icon-css');. As data/_extra/Header_SocialMedia/page.php is generated during installation, you must change the content manually if You update Tools.php and the Bootstrap4 - theme.
-
-````
-$content	= '<a title="Twitter" class="bi bi-twitter-x" target="_blank" href="https://x.com">&zwnj;</a>
-        <a title="Facebook" class="bi bi-facebook" target="_blank" href="https://www.facebook.com">&zwnj;</a>
-        <a title="Instagram" class="bi bi-instagram" target="_blank" href="https://www.instagram.com">&zwnj;</a>
-        <a title="LinkedIn" class="bi bi-linkedin" target="_blank" href="https://www.linkedin.com">&zwnj;</a>
-        <a title="YouTube" class="bi bi-youtube" target="_blank" href="https://www.youtube.com">&zwnj;</a>
-        <a title="Skype" class="bi bi-skype" target="_blank" href="https://www.skype.com">&zwnj;</a>';
-````
-
 
 2. “X” is Twitter's rebranded identity, envisioned by Elon Musk, who acquired Twitter in 2022 .
 
@@ -39,5 +28,17 @@ $content	= '<a title="Twitter" class="bi bi-twitter-x" target="_blank" href="htt
 
 * An alternative is a bootstrap-icon : https://icons.getbootstrap.com/icons/twitter-x/    --- or also very simple a white X
 < i class="fa fa-times" style="color: white; font-size:18px;"></i> 
-
 *** FA - [Cheatsheet online](https://docs.fontawesome.com/web/style/style-cheatsheet)
+4. In the newest Bootstrap 4 -theme of 11/2026 the Fa-icons-code has been changed to bootstrap-icons.  The install/Tools.php has been modified and bootstrap icon is loaded in the template.php with  common::LoadComponents('bt5-icon-css');. As data/_extra/Header_SocialMedia/page.php is generated during installation, you must change the content manually if You update Tools.php and the Bootstrap4 - theme.
+
+````
+$content	= '<a title="Twitter" class="bi bi-twitter-x" target="_blank" href="https://x.com">&zwnj;</a>
+        <a title="Facebook" class="bi bi-facebook" target="_blank" href="https://www.facebook.com">&zwnj;</a>
+        <a title="Instagram" class="bi bi-instagram" target="_blank" href="https://www.instagram.com">&zwnj;</a>
+        <a title="LinkedIn" class="bi bi-linkedin" target="_blank" href="https://www.linkedin.com">&zwnj;</a>
+        <a title="YouTube" class="bi bi-youtube" target="_blank" href="https://www.youtube.com">&zwnj;</a>
+        <a title="Skype" class="bi bi-skype" target="_blank" href="https://www.skype.com">&zwnj;</a>';
+````
+
+
+
