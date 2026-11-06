@@ -29,7 +29,7 @@ Typesettercms uses Fontawesome 4.7, which is old but in most cases sufficient [3
 * An alternative is a bootstrap-icon : https://icons.getbootstrap.com/icons/twitter-x/    --- or also very simple a white X
 < i class="fa fa-times" style="color: white; font-size:18px;"></i> 
 *** FA - [Cheatsheet online](https://docs.fontawesome.com/web/style/style-cheatsheet)
-4. In the newest Bootstrap 4 -theme of 11/2026 the Fa-icons-code has been changed to bootstrap-icons.  The install/Tools.php has been modified and bootstrap icon is loaded in the template.php with  common::LoadComponents('bt5-icon-css');. As data/_extra/Header_SocialMedia/page.php is generated during installation, you must change the content manually if You update Tools.php and the Bootstrap4 - theme.
+4. In the **newest Bootstrap 4 -theme of 11/2026** the Fa-icons-code has been replaced with bootstrap-icons.  The install/Tools.php has been modified and bootstrap icon is loaded in the template.php with  common::LoadComponents('bt5-icon-css');. As data/_extra/Header_SocialMedia/page.php is generated during installation, you must change the content manually if You update Tools.php and the Bootstrap4 - theme.
 
 ````
 $content	= '<a title="Twitter" class="bi bi-twitter-x" target="_blank" href="https://x.com">&zwnj;</a>
