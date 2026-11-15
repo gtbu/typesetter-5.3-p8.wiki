@@ -4,7 +4,9 @@ Most of the inbuilt [themes](https://github.com/gtbu/Typesetter5.2/wiki/Theme-De
 
 2. The inbuilt Scssphp-Compiler can handle Bootstrap 3 to 5.3 : 
 
-** Bootstrap 4 - Theme : This theme can be adjusted directly in the site : Right top corner "Layout-Editor" (colors - small mode etc.)
+** Bootstrap 4 - Theme : This theme can be adjusted directly in the site : Right top corner "Layout-Editor" (colors - small mode etc.) The content of the editable areas _Header Contact_  and _Header Social Media_ stands  in the InstallCheck.php of the theme and in 'include/install.Tools.php and after Cms-installation in 'data\_extra\Header_SocialMedia\page.php'. The newest version uses local fonts.
+
+** Bootstrap5  - Theme : This new update of the Bootstrap4-theme is still in beta.
 
 ** Bootstrap 5.3 multi : This theme has a multi-dropdown and an offcanvas - sidebar . It is an example of use of the ScssPHP compiler with Bootstrap 5.3 
 
